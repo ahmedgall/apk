@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calzy OS | المتجر الرسمي</title>
+    <style>
+        :root {
+            --neon-purple: #8a2be2;
+            --neon-green: #39ff14;
+            --dark-bg: #050505;
+            --card-bg: #121212;
+        }
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Cairo', sans-serif; /* خط عربي أنيق */
+            margin: 0;
+            line-height: 1.6;
+        }
+        .container { max-width: 600px; margin: auto; padding: 20px; }
+        
+        /* Hero Section */
+        .hero { padding: 40px 0; text-align: center; }
+        .app-logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 22%;
+            box-shadow: 0 0 30px var(--neon-purple);
+            border: 2px solid var(--neon-purple);
+            margin-bottom: 20px;
+        }
+        h1 { font-size: 2.5rem; margin: 10px 0; color: #fff; }
+        .tagline { color: #aaa; font-size: 1.1rem; }
+
+        /* الأزرار */
+        .btn-container { margin: 30px 0; }
+        .btn-download {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--neon-purple), #6a0dad);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 800;
+            font-size: 1.3rem;
+            transition: 0.3s;
+            box-shadow: 0 8px 20px rgba(138, 43, 226, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        .btn-download:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px rgba(57, 255, 20, 0.4);
+            background: var(--neon-green);
+            color: #000;
+        }
+        .file-info { font-size: 0.8rem; color: var(--neon-green); margin-top: 10px; }
+
+        /* المعرض */
+        .gallery {
+            display: flex;
+            overflow-x: auto;
+            gap: 12px;
+            padding: 20px 0;
+            scrollbar-width: none; /* إخفاء شريط التمرير */
+        }
+        .gallery::-webkit-scrollbar { display: none; }
+        .gallery img {
+            width: 220px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+        .gallery img:hover { border-color: var(--neon-green); }
+
+        /* المميزات */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 30px;
+            text-align: right;
+        }
+        .feature-card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 15px;
+            border-bottom: 3px solid var(--neon-purple);
+        }
+        .feature-card h3 { margin-top: 0; color: var(--neon-green); font-size: 1rem; }
+        .feature-card p { font-size: 0.9rem; margin: 0; color: #ccc; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <div class="hero">
+        <img src="bm.png" alt="Calzy Logo" class="app-logo">
+        <h1>Calzy OS</h1>
+        <p class="tagline">الجيل الجديد من حاسبات اللياقة البدنية</p>
+        
+        <div class="btn-container">
+            <a href="https://www.mediafire.com/file/nf7bgembnpi8kl6/base.apk/file?dkey=hrh7mwl8pln&r=1824" download="CalzyApp.apk" class="btn-download">تحميل APK مباشر</a>
+            <p class="file-info">الحجم: 179 كيلوبايت فقط | آمن 100%</p>
+        </div>
+    </div>
+
+    <div class="gallery">
+        <img src="bn.jpg" alt="سعر السعرات">
+        <img src="bmi.jpg" alt="BMI">
+        <img src="oil.jpg" alt="الدهون">
+        </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>أداء فائق</h3>
+            <p>مبني بتقنية WebAPK ليعمل بسرعة البرق على هاتفك.</p>
+        </div>
+        <div class="feature-card">
+            <h3>دقة متناهية</h3>
+            <p>حسابات دقيقة للسعرات والماكروز بناءً على هدفك.</p>
+        </div>
+        <div class="feature-card">
+            <h3>دليل SVG</h3>
+            <p>رسوم متحركة عالية الجودة لشرح التمارين.</p>
+        </div>
+        <div class="feature-card">
+            <h3>صفر إعلانات</h3>
+            <p>تجربة مستخدم نظيفة تركز على صحتك فقط.</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
